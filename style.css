@@ -1,0 +1,206 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.content {
+    display: flex;
+    background-color: rgb(14, 190, 166);
+    box-shadow: 5px 5px 20px rgb(139, 27, 27);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-logo img {
+    height: 60px;
+    width: 100px;
+    margin-left: 100px;
+}
+
+.nav-list ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    margin-left: 200px;
+    margin-top: 20px;
+}
+
+.nav-list li a {
+    color: white;
+    text-decoration: none;
+    margin: 2px 10px 2px 10px;
+}
+
+/* .nav-list li a{
+    text-decoration: none;
+} */
+
+.nav-btn {
+    margin-left: 80px;
+    /* margin-top: 5px; */
+    padding: 10px;
+    /* border: 1px solid red; */
+    width: 150px;
+}
+
+.but-1 {
+    padding: 5px;
+    margin: 5px;
+    width: 60px;
+    background-color: orange;
+    color: white;
+    border-radius: 5px;
+    border: none;
+}
+
+:hover.but-1 {
+    padding: 5px;
+    margin: 5px;
+    width: 60px;
+    background-color: transparent;
+    color: orange;
+    /* border-color: brown; */
+    border-radius: 5px;
+    border: 2px solid orange;
+}
+
+.but-2 {
+    padding: 5px;
+    margin: 5px;
+    width: 60px;
+    background-color: orange;
+    color: white;
+    border-radius: 5px;
+    border: none;
+}
+
+:hover.but-2 {
+    padding: 5px;
+    margin: 5px;
+    width: 60px;
+    background-color: transparent;
+    color: orange;
+    /* border-color: brown; */
+    border-radius: 5px;
+    border: 2px solid orange;
+}
+
+/* .section-start{
+    position: relative;
+} */
+
+.section-start {
+
+    background-image: url(./image/background.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: centerx;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+
+
+
+
+    /* padding: 0px 20px; */
+    /* margin-top: 10px;
+    position: relative;
+    width: 500px;
+
+    color: white;
+    text-align: center;
+    height: 100vh;
+    background-repeat: no-repeat; */
+}
+
+
+.but-3 {
+    width: 100px;
+    height: 50px;
+    border-radius: 5px;
+    border: none;
+    margin-left: 100px;
+    margin-top: 90px;
+    background-color: orange;
+    color: white;
+
+}
+
+:hover.but-3 {
+    width: 100px;
+    height: 50px;
+    border-radius: 5px;
+    /* border: none; */
+    margin-left: 100px;
+    margin-top: 90px;
+    background-color: transparent;
+    color: orange;
+    border: 2px solid orange;
+}
+
+.section-2 {
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: center;
+    width: 1150px;
+    height: 250px;
+    margin: 150px;
+    margin-top: -80px;
+    color: white;
+    text-align: center;
+    /* margin: 100px; */
+}
+
+.card-1 {
+    background-color: skyblue;
+    width: 400px;
+    margin: 10px;
+    border-radius: 20px;
+}
+
+.card-2 {
+    background-color: greenyellow;
+    width: 400px;
+    margin: 10px;
+    border-radius: 20px;
+}
+
+.card-3 {
+    background-color: orange;
+    width: 400px;
+    margin: 10px;
+    border-radius: 20px;
+}
+
+.card-chaid-2 {
+    /* border: 1px solid red; */
+    margin: 18px 1px 10px 10px;
+    width: 350px;
+    height: 205px;
+    font-size: 2em;
+
+}
+
+.card-chaid-3 {
+    /* border: 1px solid red; */
+    margin: 18px 1px 10px 10px;
+    width: 350px;
+    height: 205px;
+    font-size: 2em;
+
+}
+
+.card-chaid-1 {
+    /* border: 1px solid red; */
+    margin: 18px 1px 10px 10px;
+    width: 350px;
+    height: 205px;
+    font-size: 2em;
+
+}
